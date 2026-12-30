@@ -10,33 +10,33 @@
   "hyperparameter_search_objective": "maximize validation ROC-AUC",
   "hyperparameter_search_evaluations": 90,
   "best_hyperparameters": {
-    "n_estimators": 226,
+    "n_estimators": 168,
     "max_depth": 2,
-    "learning_rate": 0.03569289,
-    "min_child_weight": 6.45174431,
-    "subsample": 0.97155331,
-    "colsample_bytree": 0.96386298,
-    "reg_lambda": 16.98982705,
-    "reg_alpha": 1.84235857,
-    "gamma": 1.58167425
+    "learning_rate": 0.04354328,
+    "min_child_weight": 5.67141095,
+    "subsample": 0.91764505,
+    "colsample_bytree": 0.88587716,
+    "reg_lambda": 16.66733197,
+    "reg_alpha": 2.73557505,
+    "gamma": 1.14694851
   },
-  "roc_auc": 0.774645,
-  "gini": 0.54929,
-  "average_precision_pr_auc": 0.672665,
-  "ks_statistic": 0.424232,
-  "log_loss": 0.549963,
-  "classification_threshold": 0.515,
-  "precision_at_threshold": 0.583512,
-  "recall_at_threshold": 0.606904,
-  "f1_at_threshold": 0.594978,
+  "roc_auc": 0.774764,
+  "gini": 0.549528,
+  "average_precision_pr_auc": 0.672487,
+  "ks_statistic": 0.423097,
+  "log_loss": 0.550649,
+  "classification_threshold": 0.51,
+  "precision_at_threshold": 0.577731,
+  "recall_at_threshold": 0.612472,
+  "f1_at_threshold": 0.594595,
   "confusion_matrix": [
     [
-      1713,
-      389
+      1700,
+      402
     ],
     [
-      353,
-      545
+      348,
+      550
     ]
   ]
 }

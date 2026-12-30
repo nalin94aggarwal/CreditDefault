@@ -24,28 +24,28 @@ Why: credit default scoring is a ranking/discrimination problem. ROC-AUC is thre
 - hyperparameter_search_method: bayesian
 - hyperparameter_search_objective: maximize validation ROC-AUC
 - hyperparameter_search_evaluations: 90
-- best_hyperparameters: {'n_estimators': 226, 'max_depth': 2, 'learning_rate': 0.03569289, 'min_child_weight': 6.45174431, 'subsample': 0.97155331, 'colsample_bytree': 0.96386298, 'reg_lambda': 16.98982705, 'reg_alpha': 1.84235857, 'gamma': 1.58167425}
-- roc_auc: 0.774645
-- gini: 0.54929
-- average_precision_pr_auc: 0.672665
-- ks_statistic: 0.424232
-- log_loss: 0.549963
-- classification_threshold: 0.515
-- precision_at_threshold: 0.583512
-- recall_at_threshold: 0.606904
-- f1_at_threshold: 0.594978
+- best_hyperparameters: {'n_estimators': 168, 'max_depth': 2, 'learning_rate': 0.04354328, 'min_child_weight': 5.67141095, 'subsample': 0.91764505, 'colsample_bytree': 0.88587716, 'reg_lambda': 16.66733197, 'reg_alpha': 2.73557505, 'gamma': 1.14694851}
+- roc_auc: 0.774764
+- gini: 0.549528
+- average_precision_pr_auc: 0.672487
+- ks_statistic: 0.423097
+- log_loss: 0.550649
+- classification_threshold: 0.51
+- precision_at_threshold: 0.577731
+- recall_at_threshold: 0.612472
+- f1_at_threshold: 0.594595
 
 Confusion matrix order: actual rows [non-default, default] x predicted columns [non-default, default].
 
 ```json
 [
   [
-    1713,
-    389
+    1700,
+    402
   ],
   [
-    353,
-    545
+    348,
+    550
   ]
 ]
 ```
@@ -65,8 +65,8 @@ Confusion matrix order: actual rows [non-default, default] x predicted columns [
 - **Delinquencies in last 2 years** (`num_delinquencies_2yr`): Counts recent serious repayment issues.
 - **Payment-to-bill ratio** (`pay_to_bill_ratio`): Compares recent payments with billed amounts.
 - **Open accounts** (`num_open_accounts`): Shows breadth of current credit obligations.
-- **Spend-to-limit ratio** (`spend_to_limit_ratio`): Compares spending level with the credit limit.
 - **Bankruptcy flag** (`bankruptcy_flag`): Indicates whether a bankruptcy signal is present.
+- **Spend-to-limit ratio** (`spend_to_limit_ratio`): Compares spending level with the credit limit.
 - **Returned payment count** (`returned_payment_count`): Counts failed or returned payments.
 - **Income stability index** (`income_stability_index`): Captures the steadiness of income over time.
 - **Cash advance usage** (`cash_advance_usage_pct`): Cash advance reliance can indicate short-term liquidity stress.
@@ -88,14 +88,14 @@ Confusion matrix order: actual rows [non-default, default] x predicted columns [
 
 ```text
 search_method  search_step                  search_phase  acquisition_expected_improvement  n_estimators  max_depth  learning_rate  min_child_weight  subsample  colsample_bytree  reg_lambda  reg_alpha    gamma  roc_auc     gini  average_precision  log_loss
-     bayesian           21 bayesian_expected_improvement                          0.003804           226          2       0.035693          6.451744   0.971553          0.963863   16.989827   1.842359 1.581674 0.774645 0.549290           0.672665  0.549963
-     bayesian           80 bayesian_expected_improvement                          0.000006           349          2       0.024544          1.052400   0.760352          0.923151   23.015902   0.124115 1.068748 0.774481 0.548962           0.673139  0.548852
-     bayesian           25 bayesian_expected_improvement                          0.000435           443          2       0.019556          1.202194   0.726990          0.955895   23.406385   0.687900 2.189547 0.774441 0.548881           0.673435  0.549195
-     bayesian           68 bayesian_expected_improvement                          0.000062           182          2       0.030905          1.677652   0.881465          0.983297    7.207829   0.012968 1.056270 0.774300 0.548600           0.671025  0.551656
-     bayesian           45 bayesian_expected_improvement                          0.000039           344          2       0.015844          7.202806   0.650667          0.983271    0.485052   0.654922 2.584908 0.774180 0.548360           0.672271  0.551448
-     bayesian           83 bayesian_expected_improvement                          0.000010           353          2       0.020225          5.016702   0.943975          0.999042    7.982185   0.000817 1.832594 0.774171 0.548342           0.671971  0.549941
-     bayesian           35 bayesian_expected_improvement                          0.000810           423          2       0.015436          2.518075   0.965388          0.855139   12.863490   4.986721 0.535850 0.774115 0.548229           0.671815  0.551783
-     bayesian           47 bayesian_expected_improvement                          0.000315           202          2       0.024993          3.204893   0.962742          0.994265    0.720041   0.171814 2.563162 0.774090 0.548179           0.670808  0.552577
-     bayesian           26 bayesian_expected_improvement                          0.000365           183          2       0.029151          0.914940   0.838739          0.809502    0.959481   0.825644 1.514841 0.774083 0.548167           0.671803  0.552132
-     bayesian           64 bayesian_expected_improvement                          0.000060           286          2       0.030179          7.209902   0.897451          0.993024   21.285607   0.359816 2.734447 0.774058 0.548117           0.672670  0.549644
+     bayesian           57 bayesian_expected_improvement                          0.001324           168          2       0.043543          5.671411   0.917645          0.885877   16.667332   2.735575 1.146949 0.774764 0.549528           0.672487  0.550649
+     bayesian           83 bayesian_expected_improvement                          0.000017           538          2       0.015481          7.870464   0.763828          0.871685   17.394730   0.000141 2.779025 0.774562 0.549125           0.673940  0.549403
+     bayesian           87 bayesian_expected_improvement                          0.000024           342          2       0.019239          6.875083   0.977135          0.966992   21.916405   0.188280 0.654389 0.774406 0.548812           0.671763  0.551375
+     bayesian           88 bayesian_expected_improvement                          0.000040           358          2       0.021259          7.855347   0.833109          0.939657   10.585497   0.011449 2.766458 0.774332 0.548664           0.673359  0.549636
+     bayesian           89 bayesian_expected_improvement                          0.000041           361          2       0.017455          6.469856   0.808160          0.914182    0.525406   2.632512 1.305889 0.774085 0.548169           0.672158  0.550376
+     bayesian           32 bayesian_expected_improvement                          0.000665           410          2       0.015226         10.708269   0.874442          0.855683    2.390066   0.259943 2.208497 0.774048 0.548095           0.671977  0.550820
+     bayesian           78 bayesian_expected_improvement                          0.000020           545          2       0.016909         10.724216   0.838200          0.975058    4.763831   1.684726 1.146940 0.773947 0.547895           0.672898  0.549183
+     bayesian           43 bayesian_expected_improvement                          0.000070           359          2       0.017230         10.544424   0.769421          0.980203    1.958466   0.914238 0.411683 0.773867 0.547734           0.672433  0.550340
+     bayesian           59 bayesian_expected_improvement                          0.000048           171          2       0.039559          5.134620   0.991981          0.838403    0.423802   2.034672 1.825558 0.773831 0.547662           0.671648  0.551046
+     bayesian           82 bayesian_expected_improvement                          0.000006           469          2       0.020882          6.360968   0.719854          0.884346   15.046243   0.065365 0.310150 0.773798 0.547596           0.673512  0.548680
 ```
