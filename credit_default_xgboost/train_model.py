@@ -389,10 +389,10 @@ def select_uncorrelated_features(
 
 
 XGB_PARAM_SPACE = {
-    "n_estimators": ("int", 150, 900),
+    "n_estimators": ("int", 100, 1000),
     "max_depth": ("int", 2, 5),
     "learning_rate": ("log", 0.015, 0.18),
-    "min_child_weight": ("log", 0.5, 12.0),
+    "min_child_weight": ("log", 5, 12.0),
     "subsample": ("float", 0.65, 1.0),
     "colsample_bytree": ("float", 0.65, 1.0),
     "reg_lambda": ("log", 0.2, 25.0),
