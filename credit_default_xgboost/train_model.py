@@ -347,7 +347,7 @@ def score_candidate_features(X: pd.DataFrame, y: pd.Series, features: List[str])
     scores = pd.DataFrame(rows)
     scores["mi_rank_score"] = scores["mutual_information"].rank(pct=True)
     scores["auc_rank_score"] = scores["univariate_auc_lift"].rank(pct=True)
-    scores["selection_score"] = 0.65 * scores["mi_rank_score"] + 0.35 * scores["auc_rank_score"]
+    scores["selection_score"] = 0.60 * scores["mi_rank_score"] + 0.40 * scores["auc_rank_score"]
     return scores.sort_values("selection_score", ascending=False)
 
 
