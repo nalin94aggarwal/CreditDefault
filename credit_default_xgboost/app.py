@@ -237,7 +237,7 @@ def main() -> None:
         layout="wide",
     )
 
-    st.title("Credit Default XGBoost Scorer")
+    st.title("Credit Default XGBoost Scorer using kaggle datasets")
     st.caption("Compact explainable model using fewer than 20 low-correlation credit behavior variables.")
 
     try:
