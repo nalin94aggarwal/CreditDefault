@@ -264,8 +264,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train an explainable XGBoost default model.")
     parser.add_argument(
         "--data",
-        default=str(PROJECT_DIR.parent / "credit.csv"),
-        help="Path to credit.csv. Defaults to ../credit.csv from this project folder.",
+        default=str(PROJECT_DIR / "credit.csv"),
+        help="Path to credit.csv. Defaults to credit.csv in this project folder.",
     )
     parser.add_argument("--target", default=TARGET_COLUMN, help="Binary target column name.")
     parser.add_argument("--max-features", type=int, default=MAX_FEATURES)

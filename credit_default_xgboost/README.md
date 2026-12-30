@@ -1,6 +1,6 @@
 # Credit Default XGBoost Model
 
-This folder contains a complete, reproducible default-prediction project built from `../credit.csv`.
+This folder contains a complete, reproducible default-prediction project built from `credit.csv`.
 
 ## What This Builds
 
@@ -49,8 +49,8 @@ pip install -r credit_default_xgboost/requirements.txt
 ## Train The Model
 
 ```bash
-cd "/Users/nalinaggarwal/Desktop/Visual Studio/credit_default_xgboost"
-python train_model.py --data ../credit.csv
+cd "/Users/nalinaggarwal/Desktop/Visual Studio/gittraining/CreditDefault/credit_default_xgboost"
+python train_model.py --data credit.csv
 ```
 
 The training script prints the search method, number of hyperparameter evaluations, selected features, ROC-AUC, Gini, threshold, artifact path, and report path.
@@ -58,19 +58,19 @@ The training script prints the search method, number of hyperparameter evaluatio
 By default, training uses Bayesian optimization:
 
 ```bash
-python train_model.py --data ../credit.csv --search-method bayesian
+python train_model.py --data credit.csv --search-method bayesian
 ```
 
 You can run a longer overnight search by increasing the Bayesian search budget:
 
 ```bash
-python train_model.py --data ../credit.csv --bayes-init 30 --bayes-iterations 250 --bayes-candidates 1500
+python train_model.py --data credit.csv --bayes-init 30 --bayes-iterations 250 --bayes-candidates 1500
 ```
 
 For comparison with the older fixed search:
 
 ```bash
-python train_model.py --data ../credit.csv --search-method grid
+python train_model.py --data credit.csv --search-method grid
 ```
 
 ## Run The Streamlit App
