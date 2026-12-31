@@ -310,6 +310,8 @@ def main() -> None:
             hide_index=True,
         )
         st.caption(
+            "Reason codes are XGBoost contribution estimates for a single case "
+            "It is not legal adverse-action decisions or causal effects and happenes one by one ."
             "Reason codes are XGBoost contribution estimates for this single prediction. "
             "They explain model behavior, not legal adverse-action decisions or causal effects."
         )
