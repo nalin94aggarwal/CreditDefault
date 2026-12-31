@@ -311,7 +311,7 @@ def main() -> None:
         )
         st.caption(
             "Reason codes are XGBoost contribution estimates for a single case "
-            "They explain model behavior, not legal adverse-action decisions or causal effects."
+            "It is not legal adverse-action decisions or causal effects and happenes one by one ."
         )
 
         st.subheader("Input Sensitivity")
